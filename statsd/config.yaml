@@ -1,0 +1,15 @@
+name: System Stats
+version: "0.7.1"
+slug: statsd
+description: Monitor system metrics in your System Stats dashboard
+url: https://github.com/system-stats/home-assistant
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+image: exelban/statsd
+legacy: true
+host_network: true
+environment:
+  STATSD_CONFIG_DIR: /data/statsd
