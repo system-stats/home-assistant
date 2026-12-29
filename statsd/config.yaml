@@ -1,5 +1,5 @@
 name: System Stats
-version: "0.7.2"
+version: "0.7.4"
 slug: statsd
 description: Monitor system metrics in your System Stats dashboard
 url: https://github.com/system-stats/home-assistant

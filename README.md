@@ -1,6 +1,6 @@
 # <img src="statsd/icon.png" width="36" alt=""> System Stats for Home Assistant
 
-[![statsd version](https://img.shields.io/badge/statsd-0.7.2-0ea5e9)](statsd/config.yaml) [![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE) ![Supported architectures](https://img.shields.io/badge/arch-amd64%20%7C%20aarch64-64748b)
+[![statsd version](https://img.shields.io/badge/statsd-0.7.4-0ea5e9)](statsd/config.yaml) [![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE) ![Supported architectures](https://img.shields.io/badge/arch-amd64%20%7C%20aarch64-64748b)
 
 Monitor your Home Assistant OS device from anywhere with [System Stats](https://system-stats.com). Check live resource usage, explore historical charts and set alerts for high CPU or memory usage.
 
