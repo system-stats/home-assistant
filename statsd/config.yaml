@@ -13,3 +13,4 @@ legacy: true
 host_network: true
 environment:
   STATSD_CONFIG_DIR: /data/statsd
+  STATSD_MANAGED_UPDATES: "true"
